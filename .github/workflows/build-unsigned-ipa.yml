@@ -1,10 +1,13 @@
 name: Build unsigned iOS IPA
 
+
 on:
   workflow_dispatch:
 
+
 permissions:
   contents: read
+
 
 jobs:
   build:
@@ -13,8 +16,10 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+
       - name: Unpack iOS source
-        run: unzip -q NeonPlayer-iOS-source.zip -d "$RUNNER_TEMP/NeonSource"
+        run: unzip -q NeonPlayer-iOS-2.1.0-source.zip -d "$RUNNER_TEMP/NeonSource"
+
 
       - name: Build iOS app
         run: |
@@ -34,6 +39,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             build
 
+
       - name: Package unsigned IPA
         run: |
           APP_PATH="$RUNNER_TEMP/NeonBuild/Build/Products/Release-iphoneos/NeonPlayer.app"
@@ -43,6 +49,7 @@ jobs:
           cd "$RUNNER_TEMP/NeonPackage"
           /usr/bin/zip -qry "$GITHUB_WORKSPACE/NeonPlayer-unsigned.ipa" Payload
 
+
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
@@ -50,3 +57,4 @@ jobs:
           path: NeonPlayer-unsigned.ipa
           if-no-files-found: error
           retention-days: 7
+
