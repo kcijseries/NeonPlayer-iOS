@@ -17,16 +17,22 @@ jobs:
         run: unzip -q NeonPlayer-iOS-source.zip -d "$RUNNER_TEMP/NeonSource"
 
       - name: Build iOS app
-        run: >-
-          xcodebuild
-          -project "$RUNNER_TEMP/NeonSource/NeonPlayer-iOS/NeonPlayer.xcodeproj"
-          -scheme NeonPlayer
-          -configuration Release
-          -sdk iphoneos
-          -destination 'generic/platform=iOS'
-          -derivedDataPath "$RUNNER_TEMP/NeonBuild"
-          CODE_SIGNING_ALLOWED=NO
-          build
+        run: |
+          PROJECT_PATH="$(find "$RUNNER_TEMP/NeonSource" -type d -name NeonPlayer.xcodeproj -print -quit)"
+          if [ -z "$PROJECT_PATH" ]; then
+            echo "NeonPlayer.xcodeproj was not found in the source archive." >&2
+            find "$RUNNER_TEMP/NeonSource" -maxdepth 4 -print
+            exit 1
+          fi
+          xcodebuild \
+            -project "$PROJECT_PATH" \
+            -scheme NeonPlayer \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/NeonBuild" \
+            CODE_SIGNING_ALLOWED=NO \
+            build
 
       - name: Package unsigned IPA
         run: |
