@@ -6,7 +6,7 @@ A native SwiftUI adaptation inspired by the [main NeonPlayer Linux project](http
 
 Version **2.1.1** built successfully in [GitHub Actions run #4](https://github.com/kcijseries/NeonPlayer-iOS/actions/runs/51121905092) from commit [f28ad56](https://github.com/kcijseries/NeonPlayer-iOS/commit/f28ad5617384e1728466c6e987906d50956a94cf). Open the run and download **NeonPlayer-unsigned-IPA** from its **Artifacts** section. Extract **NeonPlayer-unsigned.ipa** from the artifact ZIP.
 
-GitHub retains workflow artifacts for 7 days.
+GitHub requires a sign-in to download workflow artifacts, and retains this artifact for 7 days. For a permanent public IPA, upload it as a GitHub Release asset.
 
 ## Features
 
