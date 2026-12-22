@@ -4,19 +4,23 @@ A native SwiftUI adaptation inspired by the [main NeonPlayer Linux project](http
 
 ## Latest build
 
-Version **2.1.1** built successfully in [GitHub Actions run #4](https://github.com/kcijseries/NeonPlayer-iOS/actions/runs/51121905092) from commit [f28ad56](https://github.com/kcijseries/NeonPlayer-iOS/commit/f28ad5617384e1728466c6e987906d50956a94cf). Open the run and download **NeonPlayer-unsigned-IPA** from its **Artifacts** section. Extract **NeonPlayer-unsigned.ipa** from the artifact ZIP.
+Version **2.1.2** built successfully in [GitHub Actions run #5](https://github.com/kcijseries/NeonPlayer-iOS/actions/runs/51195483382) from commit [da7bece](https://github.com/kcijseries/NeonPlayer-iOS/commit/da7beceb4b414e5775b9c9fd93f100b8db686d50). Open the run and download **NeonPlayer-unsigned-IPA** from its **Artifacts** section. Extract **NeonPlayer-unsigned.ipa** from the artifact ZIP.
 
 GitHub requires a sign-in to download workflow artifacts, and retains this artifact for 7 days. For a permanent public IPA, upload it as a GitHub Release asset.
 
 ## Features
 
 - Import individual audio files or scan selected folders from the iOS Files app
-- Browse tracks by album, artist, genre, or imported folder; search; view favorites and recent imports
+- Browse tracks by album, artist, genre, or imported folder; selecting an artist opens albums, and selecting an album opens its tracks
+- Search the library; view favorites and recently imported tracks
 - Create playlists and add tracks from the library
-- Playback controls with shuffle, repeat, seeking, and background audio
+- Playback queue, previous/next, shuffle, repeat off/all/one, seeking, and playback speed
+- Continue audio in the background with iOS lock-screen and headset media controls
 - iOS AVFoundation audio playback
 
-Some audio formats supported by Android or Linux may not play on iOS. Lyrics, replay gain, crossfade, equalizer controls, embedded cover art, and desktop media-key integration are not ported yet.
+## Android feature gaps
+
+The iOS app is not yet functionally identical to the Android app. It does not currently include synchronized lyrics, audio equalizer, replay-gain normalization, crossfade, sleep timer, Android home-screen widgets, or Android-style embedded artwork presentation. iOS also relies on the Files picker and AVFoundation, so supported formats can differ from Android.
 
 ## Sideload the unsigned IPA
 
@@ -24,7 +28,7 @@ Install the extracted IPA with a sideloading tool; the tool must sign it for you
 
 ## Build details
 
-- Version **2.1.1**, bundle identifier **com.neonplayer.ios**
+- Version **2.1.2**, bundle identifier **com.neonplayer.ios**
 - Minimum iOS version: **17**
 - [Source archive](https://github.com/kcijseries/NeonPlayer-iOS/blob/main/NeonPlayer-iOS-source.zip) includes the Xcode project and local build workflow
 - Workflow file: .github/workflows/build-unsigned-ipa.yml
