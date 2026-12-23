@@ -10,9 +10,9 @@ GitHub requires a sign-in to download workflow artifacts, and retains this artif
 
 ## Screenshots
 
-<img width="585" height="1266" alt="IMG_0013" src="https://github.com/user-attachments/assets/760c115f-9d61-4428-8919-93902a2bb6a0" />
-<img width="585" height="1266" alt="IMG_0012" src="https://github.com/user-attachments/assets/6d94ec4a-938b-483e-bfac-fbd54c6d9258" />
-<img width="585" height="1266" alt="IMG_0011" src="https://github.com/user-attachments/assets/98af81a0-ccfb-4383-ac8e-94081dc88d60" />
+<img width="292" height="633" alt="IMG_0013" src="https://github.com/user-attachments/assets/760c115f-9d61-4428-8919-93902a2bb6a0" />
+<img width="292" height="633" alt="IMG_0012" src="https://github.com/user-attachments/assets/6d94ec4a-938b-483e-bfac-fbd54c6d9258" />
+<img width="292" height="633" alt="IMG_0011" src="https://github.com/user-attachments/assets/98af81a0-ccfb-4383-ac8e-94081dc88d60" />
 
 
 ## Features
